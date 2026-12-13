@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Storage Verdict — Rent a Unit, Buy a Shed, or Pod at Home?</title>
+<meta name="description" content="Three roads priced honestly: renting a storage unit forever, buying a shed once, or keeping a pod at home — trips, escalation and salvage included.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-32.png"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="theme-color" content="#0B120C">
+<style>
+:root{--bg:#0B120C;--surface:#122016;--surface2:#0E1A12;--text:#EFF3E8;--muted:#A9B8A4;--verd:#4A9A8A;--verd-d:#2E6B5E;--gold:#B49A5B;--gold-l:#D8BE82;--line:#2A4636;--bad:#C96A5A;--radius:4px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding:22px 16px 60px}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:var(--verd);text-align:center}
+h1{font-size:clamp(2rem,6vw,3.4rem);text-align:center;margin:.15em 0 .1em;color:var(--text);font-weight:700}
+h1 em{color:var(--gold-l);font-style:italic}
+.sub{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 8px;font-style:italic}
+.orn{text-align:center;color:var(--gold);letter-spacing:.5em;margin:10px 0 20px}
+.card{background:var(--surface);border:1px solid var(--line);outline:3px double var(--verd-d);outline-offset:-7px;border-radius:var(--radius);padding:20px;margin:16px 0}
+.card h2{margin:0 0 4px;font-size:1.25rem;color:var(--gold-l);letter-spacing:.04em}
+.card h2 .orn2{color:var(--verd)}
+.hint{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+label{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+input,select{width:100%;background:var(--surface2);border:1px solid var(--line);color:var(--text);padding:10px;border-radius:3px;font-family:inherit;font-size:1rem}
+input:focus{outline:2px solid var(--verd);border-color:var(--verd)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--surface2);border:1px solid var(--line);padding:12px;border-radius:3px}
+.check input{width:auto;margin-top:4px}.check span{font-size:.95rem;text-transform:none;letter-spacing:0;color:var(--text)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 2px}
+button{cursor:pointer;font-family:inherit;border-radius:3px}
+.preset{background:transparent;border:1px solid var(--verd-d);color:var(--verd);padding:8px 12px;font-size:.88rem}
+.preset:hover{background:var(--verd-d);color:#fff}
+.primary{background:var(--verd);color:#07120E;border:1px solid var(--gold);padding:13px 20px;font-size:1.02rem;font-weight:700;letter-spacing:.05em;width:100%}
+.ghost{background:transparent;border:1px solid var(--line);color:var(--muted);padding:10px 14px}
+.seal{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.badge{width:138px;height:138px;flex:0 0 138px;border-radius:50%;border:3px double var(--gold);display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:radial-gradient(circle,#1B3020,#0E1A12 70%);color:var(--gold-l);font-weight:700;letter-spacing:.06em;font-size:.92rem;line-height:1.25}
+.verdict-text{flex:1;min-width:240px}.verdict-text h3{margin:0 0 6px;font-size:1.5rem;color:var(--text)}
+.formula{font-family:'Courier New',monospace;background:var(--surface2);border:1px solid var(--line);padding:12px 14px;color:var(--gold-l);font-size:.92rem;overflow-x:auto;white-space:nowrap;margin:12px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:14px}
+.kpi{background:var(--surface2);border:1px solid var(--line);padding:13px;border-radius:3px}.kpi b{display:block;font-size:1.45rem;color:var(--gold-l)}.kpi span{font-size:.8rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.bar{display:flex;height:26px;overflow:hidden;border:1px solid var(--line);border-radius:3px;margin:10px 0 6px}.bar div{height:100%}
+.legend{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{color:var(--verd);letter-spacing:.06em;text-transform:uppercase;font-size:.76rem}
+tr.win td{color:var(--gold-l);font-weight:700}
+.ledger{font-size:.97rem}.ledger div{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dotted var(--line)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.saved{font-size:.92rem;color:var(--muted)}.saved div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:28px}
+@media(max-width:560px){.badge{margin:0 auto}.card{padding:16px}}
+</style></head>
+<body><div class="wrap">
+<div class="eyebrow">☙ The Daily Verdict Series ❧</div>
+<h1>The Storage <em>Verdict</em></h1>
+<p class="sub">A storage unit is rent you pay for your own belongings — forever, with annual hikes. A shed is paid once. A pod sits in your driveway. Here is all three, priced honestly, trips and all.</p>
+<div class="orn">☙ · ❧ · ☙</div>
+
+<div class="card"><h2><span class="orn2">❧</span> Presets</h2><p class="hint">Start from a real pile of stuff, then make it yours.</p>
+<div class="presets" id="presets"></div></div>
+
+<div class="card"><h2><span class="orn2">☙</span> The Situation</h2><div class="grid">
+<div><label>How long you'll store (years)</label><input id="years" type="number" value="5" min="1" max="30" step="1"></div>
+<div><label>Stuff volume (10×10 units)</label><input id="units" type="number" value="1" min="0.5" max="4" step="0.5"></div>
+<div><label>Trips to the unit / month</label><input id="trips" type="number" value="2" min="0" max="12" step="1"></div>
+<div><label>Your time value ($/hr)</label><input id="timeVal" type="number" value="30" min="0" step="5"></div>
+</div><div style="height:12px"></div>
+<label style="display:block"><span class="check"><input id="yard" type="checkbox" checked><span><strong>I have yard / driveway space for a shed.</strong><br>Without it, the shed road is closed — no matter how good its math looks.</span></span></label>
+</div>
+
+<div class="card"><h2><span class="orn2">❧</span> Road A — Rent the Unit</h2><div class="grid">
+<div><label>Unit rent ($/mo, per unit)</label><input id="rent" type="number" value="165" min="0" step="5"></div>
+<div><label>Annual rent hike (%)</label><input id="rentEsc" type="number" value="4" min="0" max="15" step="0.5"></div>
+<div><label>Move-in / admin fees ($)</label><input id="moveIn" type="number" value="75" min="0" step="5"></div>
+<div><label>Round trip (miles)</label><input id="miles" type="number" value="14" min="0" step="1"></div>
+<div><label>Cost per mile ($)</label><input id="perMile" type="number" value="0.70" min="0" step="0.05"></div>
+<div><label>Time per trip (hours)</label><input id="tripHrs" type="number" value="0.75" min="0" step="0.25"></div>
+</div></div>
+
+<div class="card"><h2><span class="orn2">☙</span> Road B — Buy the Shed</h2><div class="grid">
+<div><label>Shed price ($)</label><input id="shedPrice" type="number" value="3800" min="0" step="100"></div>
+<div><label>Delivery + install ($)</label><input id="shedInstall" type="number" value="650" min="0" step="50"></div>
+<div><label>Pad + permits ($)</label><input id="shedPad" type="number" value="450" min="0" step="50"></div>
+<div><label>Upkeep + insurance ($/yr)</label><input id="shedUpkeep" type="number" value="100" min="0" step="10"></div>
+<div><label>Shed lifespan (years)</label><input id="shedLife" type="number" value="15" min="5" max="30" step="1"></div>
+<div><label>Resale recovery (% of price)</label><input id="shedRecovery" type="number" value="25" min="0" max="80" step="5"></div>
+</div></div>
+
+<div class="card"><h2><span class="orn2">❧</span> Road C — Pod at Home</h2><div class="grid">
+<div><label>Pod rent ($/mo)</label><input id="podRent" type="number" value="189" min="0" step="5"></div>
+<div><label>Annual pod hike (%)</label><input id="podEsc" type="number" value="2" min="0" max="15" step="0.5"></div>
+<div><label>Delivery + pickup ($)</label><input id="podFees" type="number" value="200" min="0" step="10"></div>
+</div>
+<button class="primary" id="calc">Render the Verdict</button></div>
+
+<div class="card" id="out" style="display:none">
+<div class="seal"><div class="badge" id="seal">—</div><div class="verdict-text"><h3 id="headline">—</h3><p id="why" style="margin:0;color:var(--muted)">—</p></div></div>
+<div class="formula" id="formula">—</div>
+<div class="kpis">
+<div class="kpi"><b id="kWin">—</b><span>Cheapest road</span></div>
+<div class="kpi"><b id="kSave">—</b><span>Saves vs priciest</span></div>
+<div class="kpi"><b id="kBreak">—</b><span>Shed break-even</span></div>
+<div class="kpi"><b id="kTrip">—</b><span>Trip tax (unit road)</span></div>
+</div>
+<h2 style="margin-top:22px"><span class="orn2">☙</span> True cost over your hold</h2>
+<div class="bar"><div id="bRent" style="background:#C96A5A"></div><div id="bShed" style="background:#4A9A8A"></div><div id="bPod" style="background:#B49A5B"></div></div>
+<p class="legend" id="barLegend">—</p>
+<div class="ledger" id="ledger"></div>
+<h2 style="margin-top:22px"><span class="orn2">❧</span> How the hold changes it</h2>
+<div style="overflow-x:auto"><table id="holdTable"></table></div>
+<h2 style="margin-top:22px"><span class="orn2">☙</span> Unit rent sweep — shed advantage</h2>
+<div style="overflow-x:auto"><table id="rentTable"></table></div>
+<div class="actions"><button class="ghost" id="saveBtn">Save this case</button><button class="ghost" id="copyBtn">Copy summary</button></div>
+<div class="saved" id="savedList" style="margin-top:10px"></div>
+</div>
+
+<div class="card"><h2><span class="orn2">❧</span> The method</h2>
+<p class="hint" style="margin:0">Rent is never just rent. The unit road charges you the escalating rent <em>plus</em> every trip — fuel, wear, and your hours — because a shed's real product is the drive you never make. The shed road charges everything once: price, delivery, pad, permits, upkeep — then credits back what the shed is still worth at the end of your hold, scaled by the life it has left. The pod road is the honest middle: no trips, no building, but rent that never ends. Storage companies raise rates because moving your stuff out is miserable. Price that misery before you sign, not after the third hike.</p></div>
+<footer>The Storage Verdict · A daily finance &amp; real-estate tool · Estimates only — check local shed permits, HOA rules and pod restrictions before you buy. Some towns and HOAs ban both. That ban is a cost too.</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const num=id=>{const v=parseFloat($(id).value);return isNaN(v)?0:v};
+const money=v=>{const s=v<0?'-':'';return s+'$'+Math.abs(Math.round(v)).toLocaleString('en-US')};
+const PRESETS={
+ 'Apartment Overflow':{years:3,units:1,trips:2,timeVal:30,yard:false,rent:165,rentEsc:4,moveIn:75,miles:14,perMile:0.7,tripHrs:0.75,shedPrice:3800,shedInstall:650,shedPad:450,shedUpkeep:100,shedLife:15,shedRecovery:25,podRent:189,podEsc:2,podFees:200},
+ 'Grandmother House Cleanout':{years:5,units:2,trips:3,timeVal:25,yard:true,rent:165,rentEsc:5,moveIn:75,miles:18,perMile:0.7,tripHrs:1,shedPrice:5200,shedInstall:800,shedPad:600,shedUpkeep:120,shedLife:15,shedRecovery:25,podRent:189,podEsc:2,podFees:200},
+ 'Landlord Staging Stash':{years:7,units:1,trips:4,timeVal:40,yard:true,rent:185,rentEsc:4,moveIn:75,miles:10,perMile:0.7,tripHrs:0.5,shedPrice:4400,shedInstall:700,shedPad:500,shedUpkeep:110,shedLife:15,shedRecovery:30,podRent:209,podEsc:2,podFees:200},
+ 'Seasonal Business Stock':{years:10,units:1.5,trips:6,timeVal:35,yard:true,rent:175,rentEsc:4.5,moveIn:100,miles:12,perMile:0.7,tripHrs:0.75,shedPrice:6500,shedInstall:900,shedPad:700,shedUpkeep:150,shedLife:20,shedRecovery:30,podRent:199,podEsc:2.5,podFees:250}
+};
+Object.keys(PRESETS).forEach(name=>{const b=document.createElement('button');b.className='preset';b.textContent=name;b.onclick=()=>{const p=PRESETS[name];Object.keys(p).forEach(k=>{if(k==='yard'){$('yard').checked=p[k]}else if($(k))$(k).value=p[k]});calc()};$('presets').appendChild(b)});
+
+function roads(yearsOverride){
+ const years=yearsOverride||num('years'),units=num('units'),trips=num('trips'),tv=num('timeVal');
+ const rent=num('rent'),esc=num('rentEsc')/100,tripCost=num('miles')*num('perMile')+num('tripHrs')*tv;
+ let rentTotal=num('moveIn'),tripTax=0;
+ for(let m=0;m<years*12;m++){const yr=Math.floor(m/12);rentTotal+=rent*units*Math.pow(1+esc,yr);const t=trips*tripCost;tripTax+=t;rentTotal+=t}
+ const upfront=num('shedPrice')+num('shedInstall')+num('shedPad');
+ const life=num('shedLife'),remain=Math.max(0,1-years/life);
+ const salvage=num('shedPrice')*(num('shedRecovery')/100)*remain;
+ const shedTotal=upfront+num('shedUpkeep')*years-salvage;
+ let podTotal=num('podFees');const pesc=num('podEsc')/100;
+ for(let m=0;m<years*12;m++){podTotal+=num('podRent')*Math.pow(1+pesc,Math.floor(m/12))}
+ return{rentTotal,shedTotal,podTotal,tripTax,upfront,salvage,years};
+}
+function breakEven(){
+ if(!$('yard').checked)return null;
+ const upfront=num('shedPrice')+num('shedInstall')+num('shedPad');
+ const rent=num('rent'),units=num('units'),esc=num('rentEsc')/100,trips=num('trips'),tv=num('timeVal');
+ const tripCost=num('miles')*num('perMile')+num('tripHrs')*tv;
+ let cumRent=num('moveIn'),cumShed=upfront;
+ for(let m=1;m<=360;m++){cumRent+=rent*units*Math.pow(1+esc,Math.floor((m-1)/12))+trips*tripCost;cumShed+=num('shedUpkeep')/12;if(cumShed<=cumRent)return m}
+ return null;
+}
+let last=null;
+function calc(){
+ const r=roads(),be=breakEven(),yard=$('yard').checked;
+ const roadsArr=[['Rent the Unit',r.rentTotal],['Buy the Shed',r.shedTotal],['Pod at Home',r.podTotal]].filter(x=>yard||x[0]!=='Buy the Shed');
+ roadsArr.sort((a,b)=>a[1]-b[1]);
+ const win=roadsArr[0],worst=roadsArr[roadsArr.length-1],gap=worst[1]-win[1];
+ let seal,head,why;
+ const shedWins=r.shedTotal<=r.rentTotal&&r.shedTotal<=r.podTotal;
+ if(!yard&&shedWins){seal='NO ROOM';head='The shed wins on paper. You have nowhere to put it.';why='The cheapest road is closed to you. Between the two roads you can actually take, '+win[0].toLowerCase()+' wins at '+money(win[1])+' over '+r.years+' years. A neighbour\u2019s garage or a smaller pile of stuff is your real third option.'}
+ else if(gap<300){seal='CLOSE CALL';head='All roads cost about the same. Buy convenience, not math.';why='The spread between best and worst is only '+money(gap)+' over '+r.years+' years. Pick the road you will actually enjoy using — access beats arithmetic at this margin.'}
+ else if(win[0]==='Buy the Shed'){seal='BUY THE SHED';head='Buy the shed. Stop renting your own belongings back.';why='The shed costs '+money(r.shedTotal)+' all-in over '+r.years+' years against '+money(r.rentTotal)+' for the unit — a '+money(r.rentTotal-r.shedTotal)+' saving, and at the end you own an asset instead of a stack of receipts.'}
+ else if(win[0]==='Rent the Unit'){seal='KEEP RENTING';head='Keep renting — for now. Your hold is too short to build.';why='Over just '+r.years+' years the unit totals '+money(r.rentTotal)+'. The shed needs '+(be?be+' months to break even':'longer than 30 years to break even')+'. Renting is the honest answer until your horizon stretches.'}
+ else{seal='POD AT HOME';head='Park the pod. No trips, no building, no hikes that bite.';why='The pod totals '+money(r.podTotal)+' over '+r.years+' years — cheapest of the roads open to you, with your stuff twenty steps away instead of a drive across town.'}
+ last={seal,r,win,gap,be,yard};
+ $('out').style.display='block';$('seal').textContent=seal;$('headline').textContent=head;$('why').textContent=why;
+ $('formula').textContent='unit = rent×units escalated + trips×(miles×$/mi + hrs×$/hr)  ·  shed = price+install+pad + upkeep×yrs − salvage  ·  pod = rent escalated + fees';
+ $('kWin').textContent=win[0];$('kSave').textContent=money(gap);$('kBreak').textContent=yard?(be?be+' mo':'Never'): 'No yard';$('kTrip').textContent=money(r.tripTax);
+ const tot=r.rentTotal+r.shedTotal+r.podTotal;
+ $('bRent').style.width=(r.rentTotal/tot*100)+'%';$('bShed').style.width=(yard?r.shedTotal/tot*100:0)+'%';$('bPod').style.width=(r.podTotal/tot*100)+'%';
+ $('barLegend').textContent='Unit '+money(r.rentTotal)+' · Shed '+(yard?money(r.shedTotal):'closed — no yard')+' · Pod '+money(r.podTotal)+' over '+r.years+' years.';
+ $('ledger').innerHTML=
+  '<div><span>Unit — rent + fees over hold</span><b>'+money(r.rentTotal-r.tripTax)+'</b></div>'+
+  '<div><span>Unit — the trip tax (fuel, wear, your hours)</span><b>'+money(r.tripTax)+'</b></div>'+
+  '<div><span>Shed — paid once, up front</span><b>'+money(r.upfront)+'</b></div>'+
+  '<div><span>Shed — salvage credited back</span><b>−'+money(r.salvage)+'</b></div>'+
+  '<div><span>Shed — true net cost</span><b>'+(yard?money(r.shedTotal):'No yard — road closed')+'</b></div>'+
+  '<div><span>Pod — true cost, zero trips</span><b>'+money(r.podTotal)+'</b></div>'+
+  '<div><span>Cost per month — winner</span><b>'+money(win[1]/(r.years*12))+'/mo</b></div>';
+ let ht='<tr><th>Hold</th><th>Unit</th><th>Shed</th><th>Pod</th><th>Winner</th></tr>';
+ [1,2,3,5,7,10].forEach(y=>{const x=roads(y);const arr=[['Unit',x.rentTotal],['Shed',x.shedTotal],['Pod',x.podTotal]].filter(a=>yard||a[0]!=='Shed');arr.sort((a,b)=>a[1]-b[1]);ht+='<tr'+(y===r.years?' class="win"':'')+'><td>'+y+' yr</td><td>'+money(x.rentTotal)+'</td><td>'+(yard?money(x.shedTotal):'—')+'</td><td>'+money(x.podTotal)+'</td><td>'+arr[0][0]+'</td></tr>'});
+ $('holdTable').innerHTML=ht;
+ let rt='<tr><th>Unit rent/mo</th><th>Unit total</th><th>Shed advantage</th></tr>';
+ const baseRent=num('rent');
+ [100,125,150,175,200,250,300].forEach(v=>{$('rent').value=v;const x=roads();rt+='<tr'+(v===baseRent?' class="win"':'')+'><td>'+money(v)+'</td><td>'+money(x.rentTotal)+'</td><td>'+(yard?money(x.rentTotal-x.shedTotal):'No yard')+'</td></tr>'});
+ $('rent').value=baseRent;$('rentTable').innerHTML=rt;
+}
+function summary(){if(!last)return'';const r=last.r;return 'THE STORAGE VERDICT — '+last.seal+'\nHold: '+r.years+' yrs · Winner: '+last.win[0]+' at '+money(last.win[1])+'\nUnit: '+money(r.rentTotal)+' (incl. '+money(r.tripTax)+' trip tax) · Shed: '+(last.yard?money(r.shedTotal):'no yard')+' · Pod: '+money(r.podTotal)+'\nShed break-even: '+(last.be?last.be+' months':'never / no yard')+' · Spread best-to-worst: '+money(last.gap)}
+$('calc').onclick=calc;
+document.querySelectorAll('input').forEach(i=>i.addEventListener('change',calc));
+$('copyBtn').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(summary());$('copyBtn').textContent='Copied ✓';setTimeout(()=>$('copyBtn').textContent='Copy summary',1500)};
+$('saveBtn').onclick=()=>{const key='storage-verdict-cases';const arr=JSON.parse(localStorage.getItem(key)||'[]');arr.push({t:new Date().toLocaleDateString(),seal:last?last.seal:'—',text:summary()});localStorage.setItem(key,JSON.stringify(arr));renderSaved()};
+function renderSaved(){const key='storage-verdict-cases';const arr=JSON.parse(localStorage.getItem(key)||'[]');$('savedList').innerHTML=arr.length?arr.map((c,i)=>'<div><span>'+c.t+' — '+c.seal+'</span><button class="ghost" data-i="'+i+'">Load</button></div>').join(''):'';$('savedList').querySelectorAll('button').forEach(b=>b.onclick=()=>{alert(arr[+b.dataset.i].text)})}
+calc();renderSaved();
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+</script></body></html>
